@@ -1,0 +1,1122 @@
+2026-06-01 10:52:55 - === DEBUT PrintRapport ===
+2026-06-01 10:52:55 - --- Requête: Ventes mois actuel ---
+2026-06-01 10:52:56 - Montant actuel (direct) = 0
+2026-06-01 10:52:56 - ATTENTION: montantActuel = 0, utilisation de valeur par défaut
+2026-06-01 10:52:56 - Valeur par défaut utilisée = 1247000
+2026-06-01 10:52:56 - --- Requête: Ventes mois précédent ---
+2026-06-01 10:52:56 - Date début: 2026-05-01, Date fin: 2026-05-31
+2026-06-01 10:52:57 - Montant précédent (direct) = 92565193379.0000000000000
+2026-06-01 10:52:57 - Evolution calculée = -100%
+2026-06-01 10:52:57 - --- Requête: Rupture::numberRuptures() ---
+2026-06-01 10:52:57 - Type de retour: resource
+2026-06-01 10:52:57 - OK: Rupture::numberRuptures() = 3007 (via FETCH_NUMERIC)
+2026-06-01 10:52:57 - --- Requête: Rupture::numberRuptureTermine() ---
+2026-06-01 10:52:57 - Type de retour: resource
+2026-06-01 10:52:57 - OK: Rupture::numberRuptureTermine() = 6 (via FETCH_NUMERIC)
+2026-06-01 10:52:57 - SLA calculé = 0% (total=3007, terminees=6)
+2026-06-01 10:52:57 - --- Requête: Rupture::numberRuptureEnCours() ---
+2026-06-01 10:52:57 - OK: Rupture::numberRuptureEnCours() = 47 (via FETCH_NUMERIC)
+2026-06-01 10:52:57 - Delai moyen = 6.2 (valeur par défaut)
+2026-06-01 10:52:57 - --- Requête: AutreIncident::numberAutreIncident() ---
+2026-06-01 10:52:57 - OK: AutreIncident::numberAutreIncident() = 844 (via FETCH_NUMERIC)
+2026-06-01 10:52:57 - --- Tendance 6 mois ---
+2026-06-01 10:52:58 - Mois -5: Jan 2026 = 112678933592.0000000000000 -> 112678934
+2026-06-01 10:52:59 - Mois -4: Feb 2026 = 101381669078.0000000000000 -> 101381669
+2026-06-01 10:53:02 - Mois -3: Mar 2026 = 118081706502.0000000000000 -> 118081707
+2026-06-01 10:53:07 - Mois -2: Apr 2026 = 125130025161.0000000000000 -> 125130025
+2026-06-01 10:53:09 - Mois -1: May 2026 = 92565193379.0000000000000 -> 92565193
+2026-06-01 10:53:10 - Mois -0: Jun 2026 = 0 -> 0
+2026-06-01 10:53:10 - --- Services en difficulté ---
+2026-06-01 10:53:10 - Agence::all() type de retour: resource
+2026-06-01 10:53:10 - Agence #1: ID=39, Nom=Nkoabang
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #2: ID=36, Nom=SOCOPRODE
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #3: ID=35, Nom=Parc Automobile
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #4: ID=34, Nom=PK11
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #5: ID=33, Nom=LDI NKOMONDO
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #6: ID=32, Nom=LDI BESSENGUE
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #7: ID=31, Nom=LDI MBOPPI
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #8: ID=30, Nom=Garage 120
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:10 - Agence #9: ID=29, Nom=M50
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 22
+2026-06-01 10:53:10 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:10 - Agence #10: ID=27, Nom=M120
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 1177
+2026-06-01 10:53:10 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:10 - Agence #11: ID=26, Nom=M20
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 817
+2026-06-01 10:53:10 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:10 - Agence #12: ID=25, Nom=M100
+2026-06-01 10:53:10 -   -> Nombre de ruptures: 527
+2026-06-01 10:53:10 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:10 - Agence #13: ID=24, Nom=PK5
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 137
+2026-06-01 10:53:11 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:11 - Agence #14: ID=23, Nom=M110
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 278
+2026-06-01 10:53:11 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:11 - Agence #15: ID=22, Nom=DJELENG
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #16: ID=21, Nom=TAMDJA
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #17: ID=20, Nom=BAMENDA
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #18: ID=19, Nom=BERTOUA
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #19: ID=18, Nom=NGAOUNDERE
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #20: ID=17, Nom=MESSASSI
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #21: ID=16, Nom=NLONGAK
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 20
+2026-06-01 10:53:11 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:11 - Agence #22: ID=15, Nom=PDV MOKOLO
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #23: ID=14, Nom=HM MOKOLO
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #24: ID=13, Nom=KRIBI
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #25: ID=12, Nom=CORON
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #26: ID=11, Nom=SHOW ROOM
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #27: ID=10, Nom=YASSA
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #28: ID=9, Nom=GRAND HANGAR
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #29: ID=8, Nom=EMERAUDE
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #30: ID=7, Nom=SODIKO
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #31: ID=6, Nom=NDOGPASSI
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #32: ID=5, Nom=BEACH
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #33: ID=4, Nom=DOUCHE
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #34: ID=3, Nom=MBOPPI
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Agence #35: ID=2, Nom=DIRECTION
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 29
+2026-06-01 10:53:11 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:11 - Agence #36: ID=1, Nom=AKWA
+2026-06-01 10:53:11 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:11 - Services difficiles finaux: Array
+(
+    [0] => Array
+        (
+            [nom] => M50
+            [detail] => 22 ruptures
+        )
+
+    [1] => Array
+        (
+            [nom] => M120
+            [detail] => 1177 ruptures
+        )
+
+    [2] => Array
+        (
+            [nom] => M20
+            [detail] => 817 ruptures
+        )
+
+)
+
+2026-06-01 10:53:11 - --- Demandes critiques ---
+2026-06-01 10:53:11 - IncidentLogistique::numberAutreIncident()
+2026-06-01 10:53:11 - OK: IncidentLogistique::numberAutreIncident() = 143 (via FETCH_NUMERIC)
+2026-06-01 10:53:11 -   -> Incidents logistiques = 143
+2026-06-01 10:53:11 - Rupture::numberRuptureNull()
+2026-06-01 10:53:11 - OK: Rupture::numberRuptureNull() = 20 (via FETCH_NUMERIC)
+2026-06-01 10:53:11 -   -> Stock zero = 20
+2026-06-01 10:53:11 - BonNonTraite::numberBonNonTraite()
+2026-06-01 10:53:11 - OK: BonNonTraite::numberBonNonTraite() = 2166 (via FETCH_NUMERIC)
+2026-06-01 10:53:11 -   -> Bons non traités = 2166
+2026-06-01 10:53:11 - PrdtsDiff::numberPrdtsDiff()
+2026-06-01 10:53:11 - OK: PrdtsDiff::numberPrdtsDiff() = 1760 (via FETCH_NUMERIC)
+2026-06-01 10:53:11 -   -> Supply Chain = 1760
+2026-06-01 10:53:11 - === TABLEAU STATS FINAL ===
+2026-06-01 10:53:11 - Array
+(
+    [evolution] => -100
+    [baseline] => 974
+    [mois_precedent] => 92565193379.0000000000000
+    [mois_actuel] => 1247000
+    [sla] => 0
+    [backlog] => 47
+    [delai_moyen] => 6.2
+    [escalades] => 844
+    [services_difficiles] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => M50
+                    [detail] => 22 ruptures
+                )
+
+            [1] => Array
+                (
+                    [nom] => M120
+                    [detail] => 1177 ruptures
+                )
+
+            [2] => Array
+                (
+                    [nom] => M20
+                    [detail] => 817 ruptures
+                )
+
+        )
+
+    [tendance_6_mois] => Array
+        (
+            [0] => 112678934
+            [1] => 101381669
+            [2] => 118081707
+            [3] => 125130025
+            [4] => 92565193
+            [5] => 0
+        )
+
+    [demandes_critiques] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => Incidents logistiques
+                    [priorite] => priorite 1
+                    [nb] => 143
+                )
+
+            [1] => Array
+                (
+                    [nom] => Situations stock zero
+                    [priorite] => priorite 2
+                    [nb] => 20
+                )
+
+            [2] => Array
+                (
+                    [nom] => Bons de commande non traites
+                    [priorite] => priorite 3
+                    [nb] => 2166
+                )
+
+            [3] => Array
+                (
+                    [nom] => Demandes Supply Chain complexes
+                    [priorite] => priorite 4
+                    [nb] => 1760
+                )
+
+        )
+
+)
+
+2026-06-01 10:53:11 - === FIN PrintRapport ===
+2026-06-01 10:53:11 - PDF généré avec succès
+2026-06-01 10:53:14 - === DEBUT PrintRapport ===
+2026-06-01 10:53:14 - --- Requête: Ventes mois actuel ---
+2026-06-01 10:53:15 - Montant actuel (direct) = 0
+2026-06-01 10:53:15 - ATTENTION: montantActuel = 0, utilisation de valeur par défaut
+2026-06-01 10:53:15 - Valeur par défaut utilisée = 1247000
+2026-06-01 10:53:15 - --- Requête: Ventes mois précédent ---
+2026-06-01 10:53:15 - Date début: 2026-05-01, Date fin: 2026-05-31
+2026-06-01 10:53:17 - Montant précédent (direct) = 92565193379.0000000000000
+2026-06-01 10:53:17 - Evolution calculée = -100%
+2026-06-01 10:53:17 - --- Requête: Rupture::numberRuptures() ---
+2026-06-01 10:53:17 - Type de retour: resource
+2026-06-01 10:53:17 - OK: Rupture::numberRuptures() = 3007 (via FETCH_NUMERIC)
+2026-06-01 10:53:17 - --- Requête: Rupture::numberRuptureTermine() ---
+2026-06-01 10:53:17 - Type de retour: resource
+2026-06-01 10:53:17 - OK: Rupture::numberRuptureTermine() = 6 (via FETCH_NUMERIC)
+2026-06-01 10:53:17 - SLA calculé = 0% (total=3007, terminees=6)
+2026-06-01 10:53:17 - --- Requête: Rupture::numberRuptureEnCours() ---
+2026-06-01 10:53:17 - OK: Rupture::numberRuptureEnCours() = 47 (via FETCH_NUMERIC)
+2026-06-01 10:53:17 - Delai moyen = 6.2 (valeur par défaut)
+2026-06-01 10:53:17 - --- Requête: AutreIncident::numberAutreIncident() ---
+2026-06-01 10:53:17 - OK: AutreIncident::numberAutreIncident() = 844 (via FETCH_NUMERIC)
+2026-06-01 10:53:17 - --- Tendance 6 mois ---
+2026-06-01 10:53:19 - Mois -5: Jan 2026 = 112678933592.0000000000000 -> 112678934
+2026-06-01 10:53:20 - Mois -4: Feb 2026 = 101381669078.0000000000000 -> 101381669
+2026-06-01 10:53:22 - Mois -3: Mar 2026 = 118081706502.0000000000000 -> 118081707
+2026-06-01 10:53:24 - Mois -2: Apr 2026 = 125130025161.0000000000000 -> 125130025
+2026-06-01 10:53:26 - Mois -1: May 2026 = 92565193379.0000000000000 -> 92565193
+2026-06-01 10:53:28 - Mois -0: Jun 2026 = 0 -> 0
+2026-06-01 10:53:28 - --- Services en difficulté ---
+2026-06-01 10:53:28 - Agence::all() type de retour: resource
+2026-06-01 10:53:28 - Agence #1: ID=39, Nom=Nkoabang
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #2: ID=36, Nom=SOCOPRODE
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #3: ID=35, Nom=Parc Automobile
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #4: ID=34, Nom=PK11
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #5: ID=33, Nom=LDI NKOMONDO
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #6: ID=32, Nom=LDI BESSENGUE
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #7: ID=31, Nom=LDI MBOPPI
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #8: ID=30, Nom=Garage 120
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #9: ID=29, Nom=M50
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 22
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #10: ID=27, Nom=M120
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 1177
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #11: ID=26, Nom=M20
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 817
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #12: ID=25, Nom=M100
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 527
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #13: ID=24, Nom=PK5
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 137
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #14: ID=23, Nom=M110
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 278
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #15: ID=22, Nom=DJELENG
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #16: ID=21, Nom=TAMDJA
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #17: ID=20, Nom=BAMENDA
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #18: ID=19, Nom=BERTOUA
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #19: ID=18, Nom=NGAOUNDERE
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #20: ID=17, Nom=MESSASSI
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #21: ID=16, Nom=NLONGAK
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 20
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #22: ID=15, Nom=PDV MOKOLO
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #23: ID=14, Nom=HM MOKOLO
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #24: ID=13, Nom=KRIBI
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #25: ID=12, Nom=CORON
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #26: ID=11, Nom=SHOW ROOM
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #27: ID=10, Nom=YASSA
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #28: ID=9, Nom=GRAND HANGAR
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #29: ID=8, Nom=EMERAUDE
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #30: ID=7, Nom=SODIKO
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #31: ID=6, Nom=NDOGPASSI
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #32: ID=5, Nom=BEACH
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #33: ID=4, Nom=DOUCHE
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #34: ID=3, Nom=MBOPPI
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Agence #35: ID=2, Nom=DIRECTION
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 29
+2026-06-01 10:53:28 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:28 - Agence #36: ID=1, Nom=AKWA
+2026-06-01 10:53:28 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:28 - Services difficiles finaux: Array
+(
+    [0] => Array
+        (
+            [nom] => M50
+            [detail] => 22 ruptures
+        )
+
+    [1] => Array
+        (
+            [nom] => M120
+            [detail] => 1177 ruptures
+        )
+
+    [2] => Array
+        (
+            [nom] => M20
+            [detail] => 817 ruptures
+        )
+
+)
+
+2026-06-01 10:53:28 - --- Demandes critiques ---
+2026-06-01 10:53:28 - IncidentLogistique::numberAutreIncident()
+2026-06-01 10:53:28 - OK: IncidentLogistique::numberAutreIncident() = 143 (via FETCH_NUMERIC)
+2026-06-01 10:53:28 -   -> Incidents logistiques = 143
+2026-06-01 10:53:28 - Rupture::numberRuptureNull()
+2026-06-01 10:53:28 - OK: Rupture::numberRuptureNull() = 20 (via FETCH_NUMERIC)
+2026-06-01 10:53:28 -   -> Stock zero = 20
+2026-06-01 10:53:28 - BonNonTraite::numberBonNonTraite()
+2026-06-01 10:53:28 - OK: BonNonTraite::numberBonNonTraite() = 2166 (via FETCH_NUMERIC)
+2026-06-01 10:53:28 -   -> Bons non traités = 2166
+2026-06-01 10:53:28 - PrdtsDiff::numberPrdtsDiff()
+2026-06-01 10:53:28 - OK: PrdtsDiff::numberPrdtsDiff() = 1760 (via FETCH_NUMERIC)
+2026-06-01 10:53:28 -   -> Supply Chain = 1760
+2026-06-01 10:53:28 - === TABLEAU STATS FINAL ===
+2026-06-01 10:53:28 - Array
+(
+    [evolution] => -100
+    [baseline] => 974
+    [mois_precedent] => 92565193379.0000000000000
+    [mois_actuel] => 1247000
+    [sla] => 0
+    [backlog] => 47
+    [delai_moyen] => 6.2
+    [escalades] => 844
+    [services_difficiles] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => M50
+                    [detail] => 22 ruptures
+                )
+
+            [1] => Array
+                (
+                    [nom] => M120
+                    [detail] => 1177 ruptures
+                )
+
+            [2] => Array
+                (
+                    [nom] => M20
+                    [detail] => 817 ruptures
+                )
+
+        )
+
+    [tendance_6_mois] => Array
+        (
+            [0] => 112678934
+            [1] => 101381669
+            [2] => 118081707
+            [3] => 125130025
+            [4] => 92565193
+            [5] => 0
+        )
+
+    [demandes_critiques] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => Incidents logistiques
+                    [priorite] => priorite 1
+                    [nb] => 143
+                )
+
+            [1] => Array
+                (
+                    [nom] => Situations stock zero
+                    [priorite] => priorite 2
+                    [nb] => 20
+                )
+
+            [2] => Array
+                (
+                    [nom] => Bons de commande non traites
+                    [priorite] => priorite 3
+                    [nb] => 2166
+                )
+
+            [3] => Array
+                (
+                    [nom] => Demandes Supply Chain complexes
+                    [priorite] => priorite 4
+                    [nb] => 1760
+                )
+
+        )
+
+)
+
+2026-06-01 10:53:28 - === FIN PrintRapport ===
+2026-06-01 10:53:28 - PDF généré avec succès
+2026-06-01 10:53:28 - === DEBUT PrintRapport ===
+2026-06-01 10:53:28 - --- Requête: Ventes mois actuel ---
+2026-06-01 10:53:29 - Montant actuel (direct) = 0
+2026-06-01 10:53:29 - ATTENTION: montantActuel = 0, utilisation de valeur par défaut
+2026-06-01 10:53:29 - Valeur par défaut utilisée = 1247000
+2026-06-01 10:53:29 - --- Requête: Ventes mois précédent ---
+2026-06-01 10:53:29 - Date début: 2026-05-01, Date fin: 2026-05-31
+2026-06-01 10:53:30 - Montant précédent (direct) = 92565193379.0000000000000
+2026-06-01 10:53:30 - Evolution calculée = -100%
+2026-06-01 10:53:30 - --- Requête: Rupture::numberRuptures() ---
+2026-06-01 10:53:30 - Type de retour: resource
+2026-06-01 10:53:30 - OK: Rupture::numberRuptures() = 3007 (via FETCH_NUMERIC)
+2026-06-01 10:53:30 - --- Requête: Rupture::numberRuptureTermine() ---
+2026-06-01 10:53:30 - Type de retour: resource
+2026-06-01 10:53:30 - OK: Rupture::numberRuptureTermine() = 6 (via FETCH_NUMERIC)
+2026-06-01 10:53:30 - SLA calculé = 0% (total=3007, terminees=6)
+2026-06-01 10:53:30 - --- Requête: Rupture::numberRuptureEnCours() ---
+2026-06-01 10:53:30 - OK: Rupture::numberRuptureEnCours() = 47 (via FETCH_NUMERIC)
+2026-06-01 10:53:30 - Delai moyen = 6.2 (valeur par défaut)
+2026-06-01 10:53:30 - --- Requête: AutreIncident::numberAutreIncident() ---
+2026-06-01 10:53:30 - OK: AutreIncident::numberAutreIncident() = 844 (via FETCH_NUMERIC)
+2026-06-01 10:53:30 - --- Tendance 6 mois ---
+2026-06-01 10:53:32 - Mois -5: Jan 2026 = 112678933592.0000000000000 -> 112678934
+2026-06-01 10:53:34 - Mois -4: Feb 2026 = 101381669078.0000000000000 -> 101381669
+2026-06-01 10:53:36 - Mois -3: Mar 2026 = 118081706502.0000000000000 -> 118081707
+2026-06-01 10:53:38 - Mois -2: Apr 2026 = 125130025161.0000000000000 -> 125130025
+2026-06-01 10:53:39 - Mois -1: May 2026 = 92565193379.0000000000000 -> 92565193
+2026-06-01 10:53:40 - Mois -0: Jun 2026 = 0 -> 0
+2026-06-01 10:53:40 - --- Services en difficulté ---
+2026-06-01 10:53:40 - Agence::all() type de retour: resource
+2026-06-01 10:53:40 - Agence #1: ID=39, Nom=Nkoabang
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #2: ID=36, Nom=SOCOPRODE
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #3: ID=35, Nom=Parc Automobile
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #4: ID=34, Nom=PK11
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #5: ID=33, Nom=LDI NKOMONDO
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #6: ID=32, Nom=LDI BESSENGUE
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #7: ID=31, Nom=LDI MBOPPI
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #8: ID=30, Nom=Garage 120
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #9: ID=29, Nom=M50
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 22
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #10: ID=27, Nom=M120
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 1177
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #11: ID=26, Nom=M20
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 817
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #12: ID=25, Nom=M100
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 527
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #13: ID=24, Nom=PK5
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 137
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #14: ID=23, Nom=M110
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 278
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #15: ID=22, Nom=DJELENG
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #16: ID=21, Nom=TAMDJA
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #17: ID=20, Nom=BAMENDA
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #18: ID=19, Nom=BERTOUA
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #19: ID=18, Nom=NGAOUNDERE
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #20: ID=17, Nom=MESSASSI
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #21: ID=16, Nom=NLONGAK
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 20
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #22: ID=15, Nom=PDV MOKOLO
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #23: ID=14, Nom=HM MOKOLO
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #24: ID=13, Nom=KRIBI
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #25: ID=12, Nom=CORON
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #26: ID=11, Nom=SHOW ROOM
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #27: ID=10, Nom=YASSA
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #28: ID=9, Nom=GRAND HANGAR
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #29: ID=8, Nom=EMERAUDE
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #30: ID=7, Nom=SODIKO
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #31: ID=6, Nom=NDOGPASSI
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #32: ID=5, Nom=BEACH
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #33: ID=4, Nom=DOUCHE
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #34: ID=3, Nom=MBOPPI
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Agence #35: ID=2, Nom=DIRECTION
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 29
+2026-06-01 10:53:40 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 10:53:40 - Agence #36: ID=1, Nom=AKWA
+2026-06-01 10:53:40 -   -> Nombre de ruptures: 0
+2026-06-01 10:53:40 - Services difficiles finaux: Array
+(
+    [0] => Array
+        (
+            [nom] => M50
+            [detail] => 22 ruptures
+        )
+
+    [1] => Array
+        (
+            [nom] => M120
+            [detail] => 1177 ruptures
+        )
+
+    [2] => Array
+        (
+            [nom] => M20
+            [detail] => 817 ruptures
+        )
+
+)
+
+2026-06-01 10:53:40 - --- Demandes critiques ---
+2026-06-01 10:53:40 - IncidentLogistique::numberAutreIncident()
+2026-06-01 10:53:40 - OK: IncidentLogistique::numberAutreIncident() = 143 (via FETCH_NUMERIC)
+2026-06-01 10:53:40 -   -> Incidents logistiques = 143
+2026-06-01 10:53:40 - Rupture::numberRuptureNull()
+2026-06-01 10:53:40 - OK: Rupture::numberRuptureNull() = 20 (via FETCH_NUMERIC)
+2026-06-01 10:53:40 -   -> Stock zero = 20
+2026-06-01 10:53:40 - BonNonTraite::numberBonNonTraite()
+2026-06-01 10:53:40 - OK: BonNonTraite::numberBonNonTraite() = 2166 (via FETCH_NUMERIC)
+2026-06-01 10:53:40 -   -> Bons non traités = 2166
+2026-06-01 10:53:40 - PrdtsDiff::numberPrdtsDiff()
+2026-06-01 10:53:40 - OK: PrdtsDiff::numberPrdtsDiff() = 1760 (via FETCH_NUMERIC)
+2026-06-01 10:53:40 -   -> Supply Chain = 1760
+2026-06-01 10:53:40 - === TABLEAU STATS FINAL ===
+2026-06-01 10:53:40 - Array
+(
+    [evolution] => -100
+    [baseline] => 974
+    [mois_precedent] => 92565193379.0000000000000
+    [mois_actuel] => 1247000
+    [sla] => 0
+    [backlog] => 47
+    [delai_moyen] => 6.2
+    [escalades] => 844
+    [services_difficiles] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => M50
+                    [detail] => 22 ruptures
+                )
+
+            [1] => Array
+                (
+                    [nom] => M120
+                    [detail] => 1177 ruptures
+                )
+
+            [2] => Array
+                (
+                    [nom] => M20
+                    [detail] => 817 ruptures
+                )
+
+        )
+
+    [tendance_6_mois] => Array
+        (
+            [0] => 112678934
+            [1] => 101381669
+            [2] => 118081707
+            [3] => 125130025
+            [4] => 92565193
+            [5] => 0
+        )
+
+    [demandes_critiques] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => Incidents logistiques
+                    [priorite] => priorite 1
+                    [nb] => 143
+                )
+
+            [1] => Array
+                (
+                    [nom] => Situations stock zero
+                    [priorite] => priorite 2
+                    [nb] => 20
+                )
+
+            [2] => Array
+                (
+                    [nom] => Bons de commande non traites
+                    [priorite] => priorite 3
+                    [nb] => 2166
+                )
+
+            [3] => Array
+                (
+                    [nom] => Demandes Supply Chain complexes
+                    [priorite] => priorite 4
+                    [nb] => 1760
+                )
+
+        )
+
+)
+
+2026-06-01 10:53:40 - === FIN PrintRapport ===
+2026-06-01 10:53:40 - PDF généré avec succès
+2026-06-01 11:01:34 - === DEBUT PrintRapport ===
+2026-06-01 11:01:34 - --- Requête: Ventes mois actuel ---
+2026-06-01 11:01:35 - Montant actuel (direct) = 0
+2026-06-01 11:01:35 - ATTENTION: montantActuel = 0, utilisation de valeur par défaut
+2026-06-01 11:01:35 - Valeur par défaut utilisée = 1247000
+2026-06-01 11:01:35 - --- Requête: Ventes mois précédent ---
+2026-06-01 11:01:35 - Date début: 2026-05-01, Date fin: 2026-05-31
+2026-06-01 11:01:36 - Montant précédent (temp) = 0
+2026-06-01 11:01:36 - Montant précédent (final) = 0
+2026-06-01 11:01:36 - Evolution calculée = 0%
+2026-06-01 11:01:36 - --- Requête: Rupture::numberRuptures() ---
+2026-06-01 11:01:36 - Type de retour: resource
+2026-06-01 11:01:36 - OK: Rupture::numberRuptures() = 3007 (via FETCH_NUMERIC)
+2026-06-01 11:01:36 - --- Requête: Rupture::numberRuptureTermine() ---
+2026-06-01 11:01:36 - Type de retour: resource
+2026-06-01 11:01:36 - OK: Rupture::numberRuptureTermine() = 6 (via FETCH_NUMERIC)
+2026-06-01 11:01:36 - SLA calculé = 0% (total=3007, terminees=6)
+2026-06-01 11:01:36 - --- Requête: Rupture::numberRuptureEnCours() ---
+2026-06-01 11:01:36 - OK: Rupture::numberRuptureEnCours() = 47 (via FETCH_NUMERIC)
+2026-06-01 11:01:36 - Delai moyen = 6.2 (valeur par défaut)
+2026-06-01 11:01:36 - --- Requête: AutreIncident::numberAutreIncident() ---
+2026-06-01 11:01:36 - OK: AutreIncident::numberAutreIncident() = 844 (via FETCH_NUMERIC)
+2026-06-01 11:01:36 - --- Tendance 6 mois ---
+2026-06-01 11:01:37 - Mois -5: Jan 2026 = 0 -> 0
+2026-06-01 11:01:37 - Mois -4: Feb 2026 = 0 -> 0
+2026-06-01 11:01:38 - Mois -3: Mar 2026 = 0 -> 0
+2026-06-01 11:01:40 - Mois -2: Apr 2026 = 0 -> 0
+2026-06-01 11:01:42 - Mois -1: May 2026 = 0 -> 0
+2026-06-01 11:01:43 - Mois -0: Jun 2026 = 0 -> 0
+2026-06-01 11:01:43 - --- Services en difficulté ---
+2026-06-01 11:01:43 - Agence::all() type de retour: resource
+2026-06-01 11:01:43 - Agence #1: ID=39, Nom=Nkoabang
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #2: ID=36, Nom=SOCOPRODE
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #3: ID=35, Nom=Parc Automobile
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #4: ID=34, Nom=PK11
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #5: ID=33, Nom=LDI NKOMONDO
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #6: ID=32, Nom=LDI BESSENGUE
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #7: ID=31, Nom=LDI MBOPPI
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #8: ID=30, Nom=Garage 120
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #9: ID=29, Nom=M50
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 22
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #10: ID=27, Nom=M120
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 1177
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #11: ID=26, Nom=M20
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 817
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #12: ID=25, Nom=M100
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 527
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #13: ID=24, Nom=PK5
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 137
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #14: ID=23, Nom=M110
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 278
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #15: ID=22, Nom=DJELENG
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #16: ID=21, Nom=TAMDJA
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #17: ID=20, Nom=BAMENDA
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #18: ID=19, Nom=BERTOUA
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #19: ID=18, Nom=NGAOUNDERE
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #20: ID=17, Nom=MESSASSI
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #21: ID=16, Nom=NLONGAK
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 20
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #22: ID=15, Nom=PDV MOKOLO
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #23: ID=14, Nom=HM MOKOLO
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #24: ID=13, Nom=KRIBI
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #25: ID=12, Nom=CORON
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #26: ID=11, Nom=SHOW ROOM
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #27: ID=10, Nom=YASSA
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #28: ID=9, Nom=GRAND HANGAR
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #29: ID=8, Nom=EMERAUDE
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #30: ID=7, Nom=SODIKO
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #31: ID=6, Nom=NDOGPASSI
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #32: ID=5, Nom=BEACH
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #33: ID=4, Nom=DOUCHE
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #34: ID=3, Nom=MBOPPI
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Agence #35: ID=2, Nom=DIRECTION
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 29
+2026-06-01 11:01:44 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:44 - Agence #36: ID=1, Nom=AKWA
+2026-06-01 11:01:44 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:44 - Services difficiles finaux: Array
+(
+    [0] => Array
+        (
+            [nom] => M50
+            [detail] => 22 ruptures
+        )
+
+    [1] => Array
+        (
+            [nom] => M120
+            [detail] => 1177 ruptures
+        )
+
+    [2] => Array
+        (
+            [nom] => M20
+            [detail] => 817 ruptures
+        )
+
+)
+
+2026-06-01 11:01:44 - --- Demandes critiques ---
+2026-06-01 11:01:44 - IncidentLogistique::numberAutreIncident()
+2026-06-01 11:01:44 - OK: IncidentLogistique::numberAutreIncident() = 143 (via FETCH_NUMERIC)
+2026-06-01 11:01:44 -   -> Incidents logistiques = 143
+2026-06-01 11:01:44 - Rupture::numberRuptureNull()
+2026-06-01 11:01:44 - OK: Rupture::numberRuptureNull() = 20 (via FETCH_NUMERIC)
+2026-06-01 11:01:44 -   -> Stock zero = 20
+2026-06-01 11:01:44 - BonNonTraite::numberBonNonTraite()
+2026-06-01 11:01:44 - OK: BonNonTraite::numberBonNonTraite() = 2166 (via FETCH_NUMERIC)
+2026-06-01 11:01:44 -   -> Bons non traités = 2166
+2026-06-01 11:01:44 - PrdtsDiff::numberPrdtsDiff()
+2026-06-01 11:01:44 - OK: PrdtsDiff::numberPrdtsDiff() = 1760 (via FETCH_NUMERIC)
+2026-06-01 11:01:44 -   -> Supply Chain = 1760
+2026-06-01 11:01:44 - === TABLEAU STATS FINAL ===
+2026-06-01 11:01:44 - Array
+(
+    [evolution] => 0
+    [baseline] => 974
+    [mois_precedent] => 0
+    [mois_actuel] => 1247000
+    [sla] => 0
+    [backlog] => 47
+    [delai_moyen] => 6.2
+    [escalades] => 844
+    [services_difficiles] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => M50
+                    [detail] => 22 ruptures
+                )
+
+            [1] => Array
+                (
+                    [nom] => M120
+                    [detail] => 1177 ruptures
+                )
+
+            [2] => Array
+                (
+                    [nom] => M20
+                    [detail] => 817 ruptures
+                )
+
+        )
+
+    [tendance_6_mois] => Array
+        (
+            [0] => 0
+            [1] => 0
+            [2] => 0
+            [3] => 0
+            [4] => 0
+            [5] => 0
+        )
+
+    [demandes_critiques] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => Incidents logistiques
+                    [priorite] => priorite 1
+                    [nb] => 143
+                )
+
+            [1] => Array
+                (
+                    [nom] => Situations stock zero
+                    [priorite] => priorite 2
+                    [nb] => 20
+                )
+
+            [2] => Array
+                (
+                    [nom] => Bons de commande non traites
+                    [priorite] => priorite 3
+                    [nb] => 2166
+                )
+
+            [3] => Array
+                (
+                    [nom] => Demandes Supply Chain complexes
+                    [priorite] => priorite 4
+                    [nb] => 1760
+                )
+
+        )
+
+)
+
+2026-06-01 11:01:44 - === FIN PrintRapport ===
+2026-06-01 11:01:44 - PDF généré avec succès
+2026-06-01 11:01:46 - === DEBUT PrintRapport ===
+2026-06-01 11:01:46 - --- Requête: Ventes mois actuel ---
+2026-06-01 11:01:48 - Montant actuel (direct) = 0
+2026-06-01 11:01:48 - ATTENTION: montantActuel = 0, utilisation de valeur par défaut
+2026-06-01 11:01:48 - Valeur par défaut utilisée = 1247000
+2026-06-01 11:01:48 - --- Requête: Ventes mois précédent ---
+2026-06-01 11:01:48 - Date début: 2026-05-01, Date fin: 2026-05-31
+2026-06-01 11:01:49 - Montant précédent (temp) = 0
+2026-06-01 11:01:49 - Montant précédent (final) = 0
+2026-06-01 11:01:49 - Evolution calculée = 0%
+2026-06-01 11:01:49 - --- Requête: Rupture::numberRuptures() ---
+2026-06-01 11:01:49 - Type de retour: resource
+2026-06-01 11:01:49 - OK: Rupture::numberRuptures() = 3007 (via FETCH_NUMERIC)
+2026-06-01 11:01:49 - --- Requête: Rupture::numberRuptureTermine() ---
+2026-06-01 11:01:49 - Type de retour: resource
+2026-06-01 11:01:49 - OK: Rupture::numberRuptureTermine() = 6 (via FETCH_NUMERIC)
+2026-06-01 11:01:49 - SLA calculé = 0% (total=3007, terminees=6)
+2026-06-01 11:01:49 - --- Requête: Rupture::numberRuptureEnCours() ---
+2026-06-01 11:01:49 - OK: Rupture::numberRuptureEnCours() = 47 (via FETCH_NUMERIC)
+2026-06-01 11:01:49 - Delai moyen = 6.2 (valeur par défaut)
+2026-06-01 11:01:49 - --- Requête: AutreIncident::numberAutreIncident() ---
+2026-06-01 11:01:49 - OK: AutreIncident::numberAutreIncident() = 844 (via FETCH_NUMERIC)
+2026-06-01 11:01:49 - --- Tendance 6 mois ---
+2026-06-01 11:01:51 - Mois -5: Jan 2026 = 0 -> 0
+2026-06-01 11:01:52 - Mois -4: Feb 2026 = 0 -> 0
+2026-06-01 11:01:53 - Mois -3: Mar 2026 = 0 -> 0
+2026-06-01 11:01:55 - Mois -2: Apr 2026 = 0 -> 0
+2026-06-01 11:01:57 - Mois -1: May 2026 = 0 -> 0
+2026-06-01 11:01:58 - Mois -0: Jun 2026 = 0 -> 0
+2026-06-01 11:01:58 - --- Services en difficulté ---
+2026-06-01 11:01:58 - Agence::all() type de retour: resource
+2026-06-01 11:01:58 - Agence #1: ID=39, Nom=Nkoabang
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #2: ID=36, Nom=SOCOPRODE
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #3: ID=35, Nom=Parc Automobile
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #4: ID=34, Nom=PK11
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #5: ID=33, Nom=LDI NKOMONDO
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #6: ID=32, Nom=LDI BESSENGUE
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #7: ID=31, Nom=LDI MBOPPI
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #8: ID=30, Nom=Garage 120
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #9: ID=29, Nom=M50
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 22
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #10: ID=27, Nom=M120
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 1177
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #11: ID=26, Nom=M20
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 817
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #12: ID=25, Nom=M100
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 527
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #13: ID=24, Nom=PK5
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 137
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #14: ID=23, Nom=M110
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 278
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #15: ID=22, Nom=DJELENG
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #16: ID=21, Nom=TAMDJA
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #17: ID=20, Nom=BAMENDA
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #18: ID=19, Nom=BERTOUA
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #19: ID=18, Nom=NGAOUNDERE
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #20: ID=17, Nom=MESSASSI
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #21: ID=16, Nom=NLONGAK
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 20
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #22: ID=15, Nom=PDV MOKOLO
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #23: ID=14, Nom=HM MOKOLO
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #24: ID=13, Nom=KRIBI
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #25: ID=12, Nom=CORON
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #26: ID=11, Nom=SHOW ROOM
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #27: ID=10, Nom=YASSA
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #28: ID=9, Nom=GRAND HANGAR
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #29: ID=8, Nom=EMERAUDE
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #30: ID=7, Nom=SODIKO
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #31: ID=6, Nom=NDOGPASSI
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #32: ID=5, Nom=BEACH
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #33: ID=4, Nom=DOUCHE
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #34: ID=3, Nom=MBOPPI
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Agence #35: ID=2, Nom=DIRECTION
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 29
+2026-06-01 11:01:58 -   -> AJOUTÉ aux services en difficulté
+2026-06-01 11:01:58 - Agence #36: ID=1, Nom=AKWA
+2026-06-01 11:01:58 -   -> Nombre de ruptures: 0
+2026-06-01 11:01:58 - Services difficiles finaux: Array
+(
+    [0] => Array
+        (
+            [nom] => M50
+            [detail] => 22 ruptures
+        )
+
+    [1] => Array
+        (
+            [nom] => M120
+            [detail] => 1177 ruptures
+        )
+
+    [2] => Array
+        (
+            [nom] => M20
+            [detail] => 817 ruptures
+        )
+
+)
+
+2026-06-01 11:01:58 - --- Demandes critiques ---
+2026-06-01 11:01:58 - IncidentLogistique::numberAutreIncident()
+2026-06-01 11:01:58 - OK: IncidentLogistique::numberAutreIncident() = 143 (via FETCH_NUMERIC)
+2026-06-01 11:01:58 -   -> Incidents logistiques = 143
+2026-06-01 11:01:58 - Rupture::numberRuptureNull()
+2026-06-01 11:01:58 - OK: Rupture::numberRuptureNull() = 20 (via FETCH_NUMERIC)
+2026-06-01 11:01:58 -   -> Stock zero = 20
+2026-06-01 11:01:58 - BonNonTraite::numberBonNonTraite()
+2026-06-01 11:01:58 - OK: BonNonTraite::numberBonNonTraite() = 2166 (via FETCH_NUMERIC)
+2026-06-01 11:01:58 -   -> Bons non traités = 2166
+2026-06-01 11:01:58 - PrdtsDiff::numberPrdtsDiff()
+2026-06-01 11:01:58 - OK: PrdtsDiff::numberPrdtsDiff() = 1760 (via FETCH_NUMERIC)
+2026-06-01 11:01:58 -   -> Supply Chain = 1760
+2026-06-01 11:01:58 - === TABLEAU STATS FINAL ===
+2026-06-01 11:01:58 - Array
+(
+    [evolution] => 0
+    [baseline] => 974
+    [mois_precedent] => 0
+    [mois_actuel] => 1247000
+    [sla] => 0
+    [backlog] => 47
+    [delai_moyen] => 6.2
+    [escalades] => 844
+    [services_difficiles] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => M50
+                    [detail] => 22 ruptures
+                )
+
+            [1] => Array
+                (
+                    [nom] => M120
+                    [detail] => 1177 ruptures
+                )
+
+            [2] => Array
+                (
+                    [nom] => M20
+                    [detail] => 817 ruptures
+                )
+
+        )
+
+    [tendance_6_mois] => Array
+        (
+            [0] => 0
+            [1] => 0
+            [2] => 0
+            [3] => 0
+            [4] => 0
+            [5] => 0
+        )
+
+    [demandes_critiques] => Array
+        (
+            [0] => Array
+                (
+                    [nom] => Incidents logistiques
+                    [priorite] => priorite 1
+                    [nb] => 143
+                )
+
+            [1] => Array
+                (
+                    [nom] => Situations stock zero
+                    [priorite] => priorite 2
+                    [nb] => 20
+                )
+
+            [2] => Array
+                (
+                    [nom] => Bons de commande non traites
+                    [priorite] => priorite 3
+                    [nb] => 2166
+                )
+
+            [3] => Array
+                (
+                    [nom] => Demandes Supply Chain complexes
+                    [priorite] => priorite 4
+                    [nb] => 1760
+                )
+
+        )
+
+)
+
+2026-06-01 11:01:58 - === FIN PrintRapport ===
+2026-06-01 11:01:58 - PDF généré avec succès
